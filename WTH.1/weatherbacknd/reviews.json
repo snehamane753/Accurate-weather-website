@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "ashish",
+    "address": "pune",
+    "email": "ashishmane239@gmail.com",
+    "review": "yes,i loved this website, make a small change put an alert mssg pop up before any disaster happens.",
+    "date": "27/8/2025, 11:47:00 pm"
+  },
+  {
+    "id": 2,
+    "name": "rishi ",
+    "address": "satara",
+    "email": "rishi@456gmail.com",
+    "review": "yes,i love it nice",
+    "date": "27/8/2025, 11:49:40 pm"
+  }
+]
